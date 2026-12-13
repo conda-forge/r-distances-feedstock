@@ -3,7 +3,7 @@
 
 package:
   name: r-distances
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9d783fbca77a763fe9193eba1e9f0fbb801db99c1d830fbb8c787ab1ac5cba48
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
